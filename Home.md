@@ -5,10 +5,10 @@
 
 ### Перелік функціоналу для мінімальної версії(MVP - minimal value product) додатку:
 
-* генерування розкладу
-* менеджмент^ навчального закладу
-* менеджмент^ викладачів
-* менеджмент^ предметів
+* [генерування розкладу](https://github.com/samson1513/Scheduling/wiki/Schedule)
+* [менеджмент^ навчального закладу](https://github.com/samson1513/Scheduling/wiki/School)
+* [менеджмент^ викладачів](https://github.com/samson1513/Scheduling/wiki/Teachers)
+* [менеджмент^ предметів](https://github.com/samson1513/Scheduling/wiki/Subjects)
 * менеджмент^ характеристик предметів
 * менеджмент^ кабінетів
 * менеджмент^ характеристик кабінетів
