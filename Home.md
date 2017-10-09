@@ -9,9 +9,8 @@
 * [менеджмент^ навчального закладу](https://github.com/samson1513/Scheduling/wiki/School)
 * [менеджмент^ викладачів](https://github.com/samson1513/Scheduling/wiki/Teachers)
 * [менеджмент^ предметів](https://github.com/samson1513/Scheduling/wiki/Subjects)
-* менеджмент^ характеристик предметів
-* менеджмент^ кабінетів
-* менеджмент^ характеристик кабінетів
+* [менеджмент^ кабінетів](https://github.com/samson1513/Scheduling/wiki/Rooms)
+* [менеджмент^ характеристик](https://github.com/samson1513/Scheduling/wiki/Properties)
 * менеджмент^ обмежень для розкладів
 
 ^ - (додавання/редагування/видалення)
